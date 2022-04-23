@@ -1,5 +1,6 @@
 # O.MG Device
-![68747470733a2f2f6f2e6d672e6c6f6c2f4f4d474361626c652d706b672e6a7067](uploads/1590e98642bc68c7e142b073dfe3befd/68747470733a2f2f6f2e6d672e6c6f6c2f4f4d474361626c652d706b672e6a7067.jpg)
+![OMG_Cable](https://user-images.githubusercontent.com/37811082/164876256-3509fc19-546f-48ff-931c-055cb06fc9e1.jpg)
+
 
 ## Description
 O.MG Cable is a USB cable with a built-in Wi-Fi microcontroller on the connector part. Accessing the O.MG cable is capable of delivering payloads and detecting keystrokes on standard operating systems, and mobile devices, allowing hackers to view usernames, passwords, and other inputs
@@ -22,7 +23,8 @@ It does use [Rubber Ducky syntax](https://docs.hak5.org/usb-rubber-ducky-1/the-d
 
 ## Keylogger
 The O.MG cable can transmit the keystrokes from AP via phone or computer and collect the information from the target. 
-![Live_keylog](uploads/3ceaae8b57b1d00a33021db4e2d3af6b/Live_keylog.png) 
+![Live_keylog](https://user-images.githubusercontent.com/37811082/164876322-ef5e9980-8052-4a15-9977-cabb3b1240a4.png)
+
 
 ## Payload
 Using the password that I capture. Which was ```SuperGoodPassword``` to drop my payload.
